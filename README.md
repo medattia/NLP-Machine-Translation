@@ -1,10 +1,10 @@
-# 🌐 NLP Final Project — French to English Machine Translation
+# NLP Final Project — French to English Machine Translation
 
 A complete machine translation pipeline comparing **LSTM Seq2Seq** vs **Transformer (MarianMT)** on the OPUS-100 French-English dataset.
 
 ---
 
-## 📋 Project Overview
+## Project Overview
 
 | | Details |
 |---|---|
@@ -15,7 +15,7 @@ A complete machine translation pipeline comparing **LSTM Seq2Seq** vs **Transfor
 
 ---
 
-## 📊 Results
+## Results
 
 | Metric | LSTM | Transformer |
 |--------|------|-------------|
@@ -26,7 +26,7 @@ A complete machine translation pipeline comparing **LSTM Seq2Seq** vs **Transfor
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 NLP-Machine-Translation/
 ├── Notebook1_EDA_Preprocessing.ipynb
@@ -38,7 +38,7 @@ NLP-Machine-Translation/
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. Clone the repository
 git clone https://github.com/medattia/NLP-Machine-Translation.git
@@ -55,7 +55,7 @@ A Google Drive mount is required to save/load data and models between notebooks.
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ### LSTM Seq2Seq
 - 2-layer Encoder LSTM + 2-layer Decoder LSTM
@@ -71,7 +71,7 @@ A Google Drive mount is required to save/load data and models between notebooks.
 
 ---
 
-## 📦 Dataset
+## Dataset
 
 - Source: OPUS-100 (fr-en) via HuggingFace
 - Training pairs: 75,218 (after filtering)
@@ -81,13 +81,13 @@ A Google Drive mount is required to save/load data and models between notebooks.
 
 ---
 
-## 🎮 Demo
+## Demo
 
 The project includes an interactive Gradio demo (Notebook 4) where you can type any French sentence and see both models translate it simultaneously.
 
 ---
 
-## 👤 Author
+## Author
 
 Muhammed Attia
 GitHub: https://github.com/medattia
