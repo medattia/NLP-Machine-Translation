@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files (too large for GitHub)
+*.pt
+*.bin
+*.pkl
+
+# Data files (too large for GitHub)
+*.json
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db

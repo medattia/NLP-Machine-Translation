@@ -1,0 +1,13 @@
+torch
+transformers
+datasets
+sentencepiece
+sacrebleu
+sacremoses
+gradio
+numpy
+pandas
+matplotlib
+seaborn
+wordcloud
+scikit-learn
